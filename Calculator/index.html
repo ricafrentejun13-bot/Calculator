@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-card">
+      <h1>Calculator</h1>
+      <p class="subtitle">Enter two numbers, choose an operation, and calculate.</p>
+
+      <label for="num1">First number</label>
+      <input id="num1" type="number" value="30" />
+
+      <label for="num2">Second number</label>
+      <input id="num2" type="number" value="1" />
+
+      <label for="operator">Operation</label>
+      <select id="operator">
+        <option value="+">+</option>
+        <option value="-" selected>-</option>
+        <option value="*">×</option>
+        <option value="/">÷</option>
+        <option value="%">%</option>
+      </select>
+
+      <button id="calculateBtn" type="button">Calculate</button>
+
+      <p id="demoText" class="demo-text"></p>
+      <p id="result" class="result" aria-live="polite">Answer will appear here.</p>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
